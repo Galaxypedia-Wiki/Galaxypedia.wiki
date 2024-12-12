@@ -1,1 +1,1 @@
-- [Home](/)
+- [Home](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki)
