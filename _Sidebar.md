@@ -1,1 +1,3 @@
 - [Home](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki)
+- [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing)
+  - [Images Guide](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Images)
