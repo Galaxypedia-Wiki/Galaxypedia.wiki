@@ -1,6 +1,6 @@
 - [Home](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki)
 - Platform
-  - [Setting up a development environment](/)
+  - [Setting up a development environment](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv)
 - Content
   - [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing)
     - [Images Guide](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Images)
