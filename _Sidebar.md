@@ -8,3 +8,4 @@
     - [Categorization]()
     - [Aliases]()
     - [Media](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Media)
+- [Help](https://discord.galaxypedia.org)
