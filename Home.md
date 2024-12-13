@@ -1,4 +1,4 @@
-Welcome to the Galaxypedia developmental wiki!
+Welcome to the Galaxypedia development wiki!
 
 This is a WIP
 
