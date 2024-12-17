@@ -3,9 +3,9 @@
   - [Setting up a development environment](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv)
 - Content
   - [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing)
-    - [Formatting Policy]()
     - [Shortcodes]()
     - [Categorization]()
     - [Aliases]()
     - [Media](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Media)
+  - [Formatting Policy]()
 - [Help](https://discord.galaxypedia.org)
