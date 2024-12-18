@@ -24,8 +24,30 @@ The directory might have other folders, say an `assets` folder, a `media` folder
 You now know how pages are structured on the Hugopedia. It's pretty simple when you look at the bigger picture.
 
 ## Making simple edits
+Simple editing is good for small changes. Say a one line patch that fixes a typo, or a rewording of a paragraph. For anything else, it's best that you use a development environment so that you can test your changes locally.
+
+...
 
 ## Making in-depth edits
 With in-depth editing, you're able to preview your changes on your device. In-depth editing requires that you have a [development environment]() set up, and that you have a modern text editor that you can use for editing (VScode, Notepad++, GNU Nano, Vim, etc.).
 
-## Creating new pages
+Assuming you have a development environment set up at this point, let's go over:
+- How you can make edits locally
+- How you can preview those changes locally
+- Using git branching alongside editing
+- How you can submit your changes to us
+
+### Making edits to a page
+...
+
+### Previewing your changes
+...
+
+### Doing your changes in branches
+...
+
+### Submitting your changes to us
+...
+
+## Page management
+This section will go over management of pages. Namely, creating and deleting pages.
