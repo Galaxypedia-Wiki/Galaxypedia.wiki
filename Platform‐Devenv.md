@@ -15,6 +15,8 @@ The first thing you'll need is Git.
 
 On Windows, you can download Git from the [official Git website](https://git-scm.com/). On MacOS, you can use `homebrew` to install Git. On Linux, you can use `apt` or your distro's package manager to install Git.
 
+**Note: If you use the Nix package manager, you can use the Nix flake to skip all of this**
+
 Once you have Git installed, you can clone the Galaxypedia repository by running the following command in your terminal:
 ```bash
 git clone https://github.com/Galaxypedia-Wiki/Galaxypedia
