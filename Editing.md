@@ -51,3 +51,9 @@ Assuming you have a development environment set up at this point, let's go over:
 
 ## Page management
 This section will go over management of pages. Namely, creating and deleting pages.
+
+### Creating a new page
+`hugo new content wiki/(ship name)`
+
+### Deleting a page
+...
