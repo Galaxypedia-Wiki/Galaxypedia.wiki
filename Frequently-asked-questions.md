@@ -1,4 +1,3 @@
-# FAQ
 This page details some frequently asked questions regarding the Galaxypedia project
 
 ## Why we switched from FANDOM to the Galaxypedia
