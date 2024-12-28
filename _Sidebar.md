@@ -8,4 +8,5 @@
     - [Aliases]()
     - [Media](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Media)
   - [Formatting Policy]()
+- [FAQ](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Frequently-asked-questions)
 - [Help](https://discord.galaxypedia.org)
