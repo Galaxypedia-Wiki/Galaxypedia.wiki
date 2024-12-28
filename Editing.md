@@ -12,6 +12,8 @@ Markdown is a text formatting language that is commonly used in forums, blogs, a
 ### Git
 The Hugopedia uses Git to track versioning. Git has a relatively steeper learning curve and is heavy on concepts. If you plan on doing in-depth editing, you should know the basics of Git (committing, pushing, branching). If you don't plan on doing in-depth editing, you don't have to worry about Git since GitHub will automate all of the Git work for you.
 
+You can learn the basics of Git [here](https://github.com/git-guides)
+
 ## Page Structure
 Pages on the Hugopedia are structured in a certain way. This section goes into depth about how they are structured and the conventions surrounding their structure.
 
