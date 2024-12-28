@@ -12,3 +12,8 @@ The Galaxy Wiki, started by SeanMorabito_YT, was the previous wiki for Galaxy. H
 - The old staff team just got sick of FANDOM forcing things onto them. We started planning on switching off of FANDOM after FANDOM announced that they would be getting rid of their Oasis skin and replacing it with their FandomDesktop skin which would require a full CSS rewrite from our already understaffed team, something that we were genuinely incapable of doing.
 
 With all of that in consideration, the Galaxypedia has numerous advantages than FANDOM. And because of that, the staff for the Galaxy Wiki abandoned it and created the Galaxypedia. The old Wiki Staff are now known as the Galaxypedia staff and help to make the Galaxypedia better than the Galaxy Wiki.
+
+## Why we switched from MediaWiki to Hugo
+WIP
+
+refer to readme for reasoning for now
