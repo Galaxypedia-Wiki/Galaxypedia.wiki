@@ -4,7 +4,7 @@ Making changes to pages on the Hugopedia is easy. Doing in-depth editing require
 First, let's go through some key concepts that you'll need to know before you set out on your editing journey.
 
 ### Hugo
-The Hugopedia uses Hugo as its backend. Hugo is a static site generator that converts Markdown files to highly optimized html files. You don't really need to remember much about this part since the platform handles all of the hugo infrastructure and exposes it to you via scripts which are more intuitive.
+The Hugopedia uses Hugo as its backend. Hugo is a static site generator that converts Markdown files to highly optimized html files. You don't really need to know much about this right now, since the platform handles all of the Hugo infrastructure and exposes it to you via scripts which are more intuitive for new contributors.
 
 ### Markdown
 Markdown is a text formatting language that is commonly used in forums, blogs, and social media. It's used to effortlessly format text to be bold, italicized, big, small, etc. If you've spent some time on the internet, you probably already know how to use markdown. If not, you can learn its syntax in 10 minutes [here](https://www.markdowntutorial.com/).
