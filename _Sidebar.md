@@ -7,6 +7,11 @@
     - [Categorization]()
     - [Aliases]()
     - [Media](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Editing-Media)
+      - Ship Image Guidelines
   - [Formatting Policy]()
+    - Ships
+    - Planets
+    - Clan Biographies
+    - Player Biographies
 - [FAQ](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Frequently-asked-questions)
 - [Help](https://discord.galaxypedia.org)
