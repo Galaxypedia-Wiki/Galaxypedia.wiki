@@ -1,5 +1,11 @@
-Welcome to the Galaxypedia development wiki!
+Welcome to the Galaxypedia Developmental Wiki!
 
-This is a WIP
+This wiki is meant to store informational articles regarding the Galaxypedia, its operations, history, etc.
 
-You likely want to start at [Setting up a devenv](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv)
+The Hugopedia (Galaxypedia v2) is currently in heavy development. That also applies to this wiki. Expect missing, outdated, or otherwise inconclusive information. To be blunt, **this wiki is WIP**.
+
+## I want to make edits
+You likely want to start at [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Editing)
+
+## I want to help with the site's development
+You'll likely want to start at [Setting up a devenv](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv)
