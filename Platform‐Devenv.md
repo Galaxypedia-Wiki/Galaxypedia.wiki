@@ -4,7 +4,7 @@ If you are a developer and want to contribute to the Galaxypedia project, you ca
 
 Get ready for a lot of downloading. There's a bunch of prerequisites that you need to install before you can get the Galaxypedia running on your machine. Here's a list of things you need to download and/or install:
 - The Galaxypedia source code (git)
-- Node.js & pnpm
+- Node.js & pnpm (if you're unsure of what version to choose, pick the LTS, as we strive to maintain compatibility with the latest LTS)
 - The Hugo CLI (version `0.139+extended` or later)
 
 I'll also preface this by saying that you should probably grab the dependencies using a package manager of your choice. On Windows, that would be `winget`. On MacOS, that would be `homebrew`. And on Linux, that would `apt` or the package manager your distro ships with.
