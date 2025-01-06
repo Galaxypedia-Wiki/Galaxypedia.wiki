@@ -10,6 +10,8 @@ Get ready for a lot of downloading. There's a bunch of prerequisites that you ne
 
 I'll also preface this by saying that you should probably grab the dependencies using a package manager of your choice. On Windows, that would be `winget`. On MacOS, that would be `homebrew`. And on Linux, that would `apt` or the package manager your distro ships with.
 
+> [!TIP]
+> Windows users may benefit from using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install) instead of Windows 
 
 ## Step 1: Download the Galaxypedia source code
 The first thing you'll need is Git.
