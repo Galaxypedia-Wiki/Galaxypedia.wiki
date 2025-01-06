@@ -14,5 +14,5 @@
     - Clan Biographies
     - Player Biographies
 - [FAQ](https://github.com/Galaxypedia-Wiki/Galaxypedia-Hugo/wiki/Frequently-asked-questions)
-- Code of Conduct
+- [Code of Conduct]()
 - [Help](https://discord.galaxypedia.org)
