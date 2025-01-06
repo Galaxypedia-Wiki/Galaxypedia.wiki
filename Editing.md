@@ -44,16 +44,38 @@ Assuming you have a development environment set up at this point, let's go over:
 - How you can submit your changes to us
 
 ### Making edits to a page
-...
+#### Finding your page
+Pages on the Hugopedia are stored in the `content/wiki` directory. To make a change to a page, you first want to navigate to the page you want to edit.
+
+Pages are categorized into sections, so you might need to navigate through a few directories to get the page you want. To make the process easier, you can use File Explorer or Finder, making sure you're in the `content/wiki` directory and have recursive search toggled on. You can also use the terminal to navigate to the page you want to edit: install [fzf](https://github.com/junegunn/fzf) and run `fzf` in the `content/wiki` directory.
+
+#### Editing your page
+Once you've found the page you want to edit, open the `index.md` in your text editor. Some pages, if they lack external media, may not have a directory, and instead have a .md file with the page title in the category directory.
+
+You can now make changes to the page. Reference the other guides to add external media, etc. Once you're done, save the file.
 
 ### Previewing your changes
-...
+Say you've saved your file and you want to see how it looks. You can do this by running `pnpm serve` in the root directory of the Hugopedia. This will start a local server that you can access by going to `localhost:1313` in your browser. You can now see your changes in real time. If you want to stop the server, press `Ctrl+C` in the terminal.
 
 ### Doing your changes in branches
-...
+Branches are a way to isolate your changes from the main codebase. This is useful if you're working on a big feature or a big change that you don't want to break the main codebase with. Branching is especially useful for the Galaxypedia because it allows us to collaborate cleanly and effectively with each other.
+
+To create a new branch, run `git checkout -b (branch name)`. This will create a new branch and switch to it, bringing over any changes you've made in the main branch.
+
+You can now make your changes in this branch, completely isolated from the main branch. Once you're done, you can open a pull request to merge your changes into the main codebase.
+
+> [!NOTE]  
+> Make sure to pull the latest changes from the upstream main branch before you start. This will prevent any merge conflicts that might arise from your changes. The specifics on doing this depend on your Git setup. Contact us if you need help with this
 
 ### Submitting your changes to us
-...
+Once you're done with your changes, you can submit them to us by opening a pull request. To do this, you need to push your changes to your fork of the repository. If you don't have a fork, you can make one by clicking the "Fork" button on the top right of the repository page. Then, set your fork as the remote origin by running `git remote add origin (link to your fork's repository e.g. https://github.com/<your username>/Galaxypedia)`.
+
+Once you've done this, you can push your changes to your fork. You can do this by running `git push origin (branch name)`. This will push your changes to your fork of the repository.
+
+Next up, you need to open a pull request. You can do this by going to the central Galaxypedia repository on GitHub, and clicking the "New pull request" button, pressing "compare across forks", selecting your fork as the head repository, and selecting the branch you made your changes in. You can then open the pull request.
+
+> [!IMPORTANT]  
+> Make sure to review the diff of your changes before you open the pull request. This will prevent any mistakes from being merged into the main codebase, and make it easier for us to review your changes. If you want your pull request to be merged quickly, try to leave us with as little work as possible.
 
 ## Page management
 This section will go over management of pages. Namely, creating and deleting pages.
