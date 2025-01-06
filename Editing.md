@@ -51,12 +51,12 @@ Assuming you have a development environment set up at this point, let's go over:
 #### Finding your page
 Pages on the Hugopedia are stored in the `content/wiki` directory. To make a change to a page, you first want to navigate to the page you want to edit.
 
-Pages are categorized into sections, so you might need to navigate through a few directories to get the page you want. To make the process easier, you can use File Explorer or Finder, making sure you're in the `content/wiki` directory and have recursive search toggled on. You can also use the terminal to navigate to the page you want to edit: install [fzf](https://github.com/junegunn/fzf) and run `fzf` in the `content/wiki` directory.
+Pages are categorized into sections, so you might need to navigate through a few directories to get the page you want. To make the process easier, you can use File Explorer or Finder, making sure you're in the `content/wiki` directory and have recursive search toggled on. You can also use the terminal to navigate to the page you want to edit; install [fzf](https://github.com/junegunn/fzf) and run `fzf` in the `content/wiki` directory.
 
 #### Editing your page
 Once you've found the page you want to edit, open the `index.md` in your text editor. Some pages, if they lack external media, may not have a directory, and instead have a .md file with the page title in the category directory.
 
-You can now make changes to the page. Reference the other guides to add external media, etc. Once you're done, save the file.
+You can now make changes to the page. Reference the other guides to add external media and do other specific tasks. Once you're done, save the file.
 
 ### Previewing your changes
 Say you've saved your file and you want to see how it looks. You can do this by running `pnpm serve` in the root directory of the Hugopedia. This will start a local server that you can access by going to `localhost:1313` in your browser. You can now see your changes in real time. If you want to stop the server, press `Ctrl+C` in the terminal.
