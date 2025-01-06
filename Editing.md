@@ -16,7 +16,7 @@ You can learn the basics of Git [here](https://github.com/git-guides).
 
 If you prefer video guides, [Fireship's video should help](https://www.youtube.com/watch?v=HkdAHXoRtos&pp=ygUTZ2l0aHViIGdpdCB0dXRvcmlhbA%3D%3D)
 
-If you don't want to use the terminal for Git, or prefer using GUI's, use [GitHub Desktop](https://github.com/apps/desktop).
+If you don't want to use the terminal for Git, or prefer using GUI, use [GitHub Desktop](https://github.com/apps/desktop).
 
 ## Page Structure
 Pages on the Hugopedia are structured in a certain way. This section goes into depth about how they are structured and the conventions surrounding their structure.
