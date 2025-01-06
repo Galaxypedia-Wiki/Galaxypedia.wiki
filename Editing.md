@@ -18,6 +18,10 @@ If you prefer video guides, [Fireship's video should help](https://www.youtube.c
 
 If you don't want to use the terminal for Git, or prefer using GUI, use [GitHub Desktop](https://github.com/apps/desktop).
 
+### Terminal
+Basic knowledge of using the terminal is required. The most you need to know is how to navigate your terminal and how to formulate and run commands.
+
+
 ## Page Structure
 Pages on the Hugopedia are structured in a certain way. This section goes into depth about how they are structured and the conventions surrounding their structure.
 
