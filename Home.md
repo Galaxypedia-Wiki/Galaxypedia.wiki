@@ -4,6 +4,7 @@ This wiki is meant to store informational articles regarding the Galaxypedia, it
 
 The Hugopedia (Galaxypedia v2) is currently in heavy development. That also applies to this wiki. Expect missing, outdated, or otherwise inconclusive information. To be blunt, **this wiki is WIP**.
 
+## Getting Started
 - I want to make edits
   - You likely want to start at [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Editing)
 - I want to help with the site's development
