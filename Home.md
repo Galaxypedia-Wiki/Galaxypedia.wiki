@@ -9,3 +9,4 @@ The Hugopedia (Galaxypedia v2) is currently in heavy development. That also appl
   - You likely want to start at [Editing](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Editing)
 - I want to help with the site's development
   - You'll likely want to start at [Setting up a devenv](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv)
+  - Most things are WIP and there's no clear/easy way to begin developing the codebase. After setting up a developer environment, please contact smallketchup82 and/or seaswimmer for further instructions
