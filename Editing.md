@@ -14,7 +14,7 @@ The Hugopedia uses Git to track versioning. Git has a relatively steeper learnin
 
 You can learn the basics of Git [here](https://github.com/git-guides).
 
-If you prefer a guided tutorial, try [Git Immersion](https://gitimmersion.com/) (Warning: It's lots of fun!)
+If you prefer a guided tutorial, try [Git Immersion](https://gitimmersion.com/) (warning: it's lots of fun!)
 
 Or if you prefer video guides, [Fireship's video should help](https://www.youtube.com/watch?v=HkdAHXoRtos&pp=ygUTZ2l0aHViIGdpdCB0dXRvcmlhbA%3D%3D)
 
