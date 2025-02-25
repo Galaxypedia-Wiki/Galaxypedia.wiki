@@ -1,5 +1,8 @@
 Making changes to pages on the Hugopedia is easy. Doing in-depth editing requires more effort. This guide will go over both methods and teach you how Hugopedia pages work, how to edit pages, and how to create pages.
 
+> [!NOTE]  
+> We will make video walkthroughs for Editing on the Hugopedia in the future
+
 ## Key Concepts
 First, let's go through some key concepts that you'll need to know before you set out on your editing journey.
 
