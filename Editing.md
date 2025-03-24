@@ -44,7 +44,7 @@ Simple editing is good for small changes. Say a one line patch that fixes a typo
 ...
 
 ## Making in-depth edits
-With in-depth editing, you're able to preview your changes on your device. In-depth editing **requires** that you have a [development environment](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv) set up, and that you have a modern text editor that you can use for editing (VScode, Notepad++, GNU Nano, Vim, etc.).
+With in-depth editing, you're able to preview your changes on your device. In-depth editing __**requires that you have a [development environment](https://github.com/Galaxypedia-Wiki/Galaxypedia/wiki/Platform%E2%80%90Devenv) set up**__, and that you have a modern text editor that you can use for editing (VScode, Notepad++, GNU Nano, Vim, etc.).
 
 Assuming you have a development environment set up at this point, let's go over:
 - How you can make edits locally
